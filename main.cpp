@@ -30,6 +30,5 @@ void printDir() {
     }
 
     //display current working directory
-    print("\nDir: %s", cwd);
+    printf("\nDir: %s", cwd);
 }
-//todo : complete the rest by sunday
